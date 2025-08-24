@@ -1,0 +1,389 @@
+@media (max-width: 1440px) {
+
+#toggle{
+height: 1.5rem;
+position: relative;
+left: 0.5rem;
+}
+
+.pic-profile{
+  position: relative;
+  left: 3%;
+}
+.Container2{
+  height: 38rem;
+}
+.About-section{
+  margin: 1rem;
+  position: relative;
+  bottom: 5rem;
+}
+.Container3{
+  height: 36rem;
+}
+.Container4{
+  height: 65rem;
+  background-color: rgb(224, 239, 218);
+}
+.services{
+  height: 50rem;
+
+}
+.cards{
+    width: 100%;
+    display: grid;
+    gap:1rem;
+    grid-template-columns: repeat(3,3fr);
+    position: relative;
+    right: 3%;
+}
+.Container5{
+  height: 50rem;
+}
+.proj-headline{
+  position: relative;
+  top: 3rem;
+}
+.proj-section{
+  display: flex;
+  justify-content: center;
+  padding-bottom: 3rem;
+}
+.proj-card{
+    width: 310px;
+    height: 385px;
+}
+
+.Container6{
+  height: 45rem;
+}
+.cert-section{
+  display: flex;
+}
+.cert-card{
+    width: 310px;
+    height: 395px;
+}
+.Contact-page{
+  width: 30%;
+}
+
+
+
+
+
+
+
+
+
+
+
+}
+
+@media (max-width: 1024px) {
+#toggle{
+height: 1.5rem;
+position: relative;
+left: 0.5rem;
+}
+
+.pic-profile{
+  position: relative;
+  left: 3%;
+}
+.Container2{
+  height: 38rem;
+}
+.About-section{
+  margin: 1rem;
+  position: relative;
+  bottom: 5rem;
+}
+.Container3{
+  height: 36rem;
+}
+.Container4{
+  height: 90rem;
+  background-color: rgb(224, 239, 218);
+}
+.services{
+  height: 75rem;
+
+}
+.cards{
+    width: 100%;
+    display: grid;
+    gap:1rem;
+    grid-template-columns: repeat(2,2fr);
+    position: relative;
+    right: 3%;
+}
+.Container5{
+  height: 63rem;
+}
+.proj-headline{
+  position: relative;
+  top: 3rem;
+}
+.proj-section{
+  padding-bottom: 3rem;
+}
+.Container6{
+  height: 60rem;
+}
+.Contact-page{
+  width: 45%;
+}
+
+}
+
+
+@media (max-width: 768px) {
+  .Container{
+    height: 550px;
+}
+
+.pic-profile{
+    position: relative;
+    left: 80px;
+    
+}
+.pic-section{
+   height:  280px;
+}
+
+
+.main-container1{
+    position: relative;
+    right: 18px;
+}
+.name{
+    font-size: 30px;
+}
+.font-profile{
+    font-size: 20px;
+}
+.download-btn{
+    font-size: 40px;
+}
+
+.btns{
+    position: relative;
+    right: 40px;
+    top: 12px;
+}
+
+.download-btn{
+    font-size: 12px;
+    text-decoration: none;
+    border-radius: 6px;
+    padding: 4px;
+}
+.read-btn{
+    font-size: 12px;
+    text-decoration: none;
+    border-radius: 6px;
+    padding: 4px;
+    position: relative;
+    right: 8%;
+
+}
+
+.Container2{
+    height: 500px;
+}
+.About-section{
+    position: relative;
+    bottom: 120px;
+    padding: 20px;
+}
+.Container3{
+    height: 550px;
+}
+
+.skill{
+   width: 400px;
+}
+.skills-sec{
+font-size: 15px;
+}
+.bar{
+    height: 15px;
+
+}
+.Container4{
+    height: 1100px;
+}
+.services{
+    height: 950px;
+    width: 650px;
+    position: relative;
+    bottom: 50px;
+   
+}
+.card{
+    display: flex;
+    right: 30%;
+    transform: translateX(-19%);
+    height: 290px;
+    width: 290px;  
+    padding-bottom: 120px;  
+}
+.cards{
+    width: 85%;
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    gap: 10px;
+    position: relative;
+    left: 15px;   
+}
+
+.Container5{
+    height: 950px;
+}
+.proj-headline{
+    padding-top: 25px;
+}
+.proj-section{
+    position: relative;
+    bottom: 6%;
+}
+
+.proj-card{
+  width: 320px;  
+  height: 370px;  
+}
+.Container6{
+    height: 950px;
+}
+.cert-section{
+    position: relative;
+    bottom: 5%;
+}
+
+.Contact-page{
+    width: 450px;
+}
+
+.footer-btm{
+    font-size: 10px;
+    font-family:monospace;
+
+}
+
+}
+
+@media (max-width: 480px) {
+  *{
+    font-size: 14px;
+  }
+
+.menu{
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+       justify-content: center;
+       align-items: center;
+       
+}
+
+label{
+        display: inline-flex;
+}
+    
+#toggler:checked~.menu{
+        max-height: 100%;
+}
+
+.list{
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+}
+.Container{
+  height: 47rem;
+}
+.profile-section{
+  display: block;
+}
+.pic-profile{
+  position: relative;
+  left:  28%;
+}
+.main-container1{
+  position: relative;
+  left: 23%;
+  top: 2rem;
+}
+.icons{
+  position: relative;
+  right: 7rem;
+}
+.btns{
+   display:block;
+   width: 30%;
+   margin: 1rem;
+}
+.download-btn{
+ position: relative;
+ left: 6rem;
+
+}
+.read-btn{
+ position: relative;
+ left: 7.5rem;
+ margin-top: 8%;
+}
+.Container2{
+  height: 55rem;
+}
+.About-section{
+  display: block;
+}
+.abt-img{
+  position: relative;
+  left: 4rem;
+}
+.abt-info{
+  position: relative;
+  bottom:6rem;
+}
+.Container3{
+  height: 35rem;
+}
+.Container4{
+  height: 145rem;
+}
+.services{
+  width: 75%;
+  height: 135rem;
+}
+.cards{
+  display: block;
+  position: relative;
+  right: 5%;
+  left: 1.2%; 
+}
+.card{
+  margin: 1rem;
+}
+.proj-headline{
+ position: relative;
+ top: -1%;
+}
+.Container5{
+  height: 125rem;
+}
+.Container6{
+  height: 125rem;
+}
+.cert-headline{
+  padding-bottom: 2rem;
+}
+.Contact-page{
+ width: 65%;
+}
+
+
+}
+
